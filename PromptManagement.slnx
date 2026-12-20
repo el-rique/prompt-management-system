@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/PromptManagement.Api/PromptManagement.Api.csproj" />
+  </Folder>
+</Solution>

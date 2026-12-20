@@ -1,0 +1,69 @@
+# .NET build products
+**/bin/
+**/obj/
+
+# .NET temporary and test output
+*.user
+*.suo
+*.tmp
+*.temp
+*.cache
+*.trx
+**/TestResults/
+**/[Tt]est[Rr]esults/
+coverage/
+**/coverage/
+coverage*.json
+*.coverage
+*.coveragexml
+
+# Node.js
+**/node_modules/
+**/dist/
+**/build/
+**/.next/
+**/.cache/
+**/.parcel-cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+.stylelintcache
+
+# Visual Studio local state
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# VS Code local state; preserve shared settings/tasks/launch/extensions
+.vscode/*.code-workspace
+.vscode/.ropeproject/
+.history/
+*.code-workspace
+.ionide/
+
+# Docker local and temporary files
+*.dockerfile.tmp
+docker-compose.override.yml
+docker-compose.*.local.yml
+compose.override.yml
+compose.*.local.yml
+**/.docker/
+
+# Environment and local application settings
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+**/appsettings.Development.json
+
+# OS temporary files
+.DS_Store
+Thumbs.db
